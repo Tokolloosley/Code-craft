@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CodeCraft, Code Craft, Java, codecraft, code craft, Java Forum">
+    <title>Services | CodeCraft&trade;</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/logo/logo-circle-transparent-bg.png"
+      type="image/png"
+    />
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      .bars {
+        width: 100%;
+        max-width: 800px;
+        display: flex;
+        flex-wrap: wrap;
+        color: white;
+        text-align: center;
+        margin: 0 auto;
+      }
+
+      .bars h2 {
+        font-size: 40px;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: black;
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      }
+
+      .bar {
+        display: flex;
+        gap: 2rem;
+        flex-wrap: wrap;
+        color: black;
+      }
+
+
+      .dot img {
+        margin-left: 0;
+      }
+
+      main {
+        margin: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 20px;
+      }
+
+      .featured-services {
+        display: flex;
+        gap: 2rem;
+        flex-wrap: wrap;
+        color: black;
+      }
+
+      .featured-service {
+        background-color: white;
+        color: black;
+        padding: 1rem;
+        border-radius: 6px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        flex: 1 1 250px;
+        min-height: 460px;
+      }
+
+      .featured-service h2 {
+        color: black;
+      }
+
+      .featured-services li {
+          color: black;
+      }
+      
+    </style>
+
+    <div class="videobg">
+      <video class="video" autoplay muted loop playsinline>
+        <source src="images/videos/background.mp4" />
+      </video>
+    </div>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="dot">
+        <a href="index.html"
+          ><img src="images/logo/logo-square.jpg" alt="Codecraft Logo"
+        /></a>
+      </div>
+      <nav class="master-nav">
+            <button id="menu-toggle" aria-label="Toggle navigation menu">&#9776; Menu</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropbtn" aria-expanded="false">
+                            Services <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="services.html">Services Page</a>
+                            <a href="code_forum.html">Code Forum</a>
+                            <a href="explaination_forum.html">Explanation Forum</a>
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Use & Credits</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="contact_us.html">Contact</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+      <input type="text" class="search" placeholder="Search..." />
+    </header>
+
+    <section>
+      <div class="services">
+        <br>
+        <h1>Our Services</h1>
+        <p>
+          We provide learning tools for people with the desire to learn how to
+          code using Java. <br />What we offer includes many courses to learn
+          from, a community forum for when you're stuck and maybe even to make
+          some friends!
+        </p>
+      </div>
+    </section>
+
+    <main>
+      <section>
+        <div class="featured-services">
+          <div class="featured-service">
+            <h2>1. Interactive Java Learning Modules</h2>
+            <p>
+              Learn Java through action — not memorization. Our interactive
+              modules take you step-by-step from the basics of syntax to
+              advanced Object-Oriented Programming (OOP) principles. <br><br>Each topic
+              includes guided tutorials, live code execution, and instant
+              feedback, so you can practice while you learn. Powered by
+              Oracle-verified learning paths and “learn by doing” principles
+              inspired by freeCodeCamp. <br><br> 
+              <b>Key Features:</b> 
+              <ul>
+                <li>Hands-on Java coding exercises </li>
+                <li>Real-time compiler and output display </li>
+                <li>Beginner to advanced progression tracking</li> 
+                <li>Clear explanations of core concepts (variables, loops, inheritance, polymorphism)</li>
+              </ul>
+              
+            </p>
+          </div>
+
+          <div class="featured-service">
+            <h2>2. CodeLab: Real-Time Practice Environment</h2>
+            <p>
+              Turn theory into mastery inside your browser. CodeLab is
+              CodeCraft’s heart — a built-in online Java environment that lets
+              you write, compile, and debug code directly on the site. <br><br> No
+              installations. No setup. Just you and your code. Designed through
+              a hybrid approach — Dreamweaver’s fast layout meets manual
+              coding’s efficiency. <br><br> 
+              <b>Key Features:</b> 
+              <ul>
+                <li>Browser-based Java IDE simulation</li> 
+               <li>Auto-save sessions and error highlighting </li>
+               <li>Test cases and coding challenges</li> 
+                <li>Performance tracking and code optimization tips</li>
+              </ul>
+               
+            </p>
+          </div>
+
+          <div class="featured-service">
+            <h2>3. Peer-to-Peer Q&A and Mentorship Hub</h2>
+            <p>
+              You’re never coding alone. Our community-driven space connects
+              learners, mentors, and educators through a structured Q&A system
+              inspired by Stack Overflow’s collaborative model. <br><br>Ask questions,
+              get feedback, and grow your confidence in a supportive learning
+              network. <br><br> 
+              <b>Key Features:</b> 
+                <ul>
+                    <li>Discussion threads for Java topics and challenges</li>
+                    <li>Upvoting and solution ranking system</li> 
+                    <li>Direct mentorship opportunities</li>
+                    <li>Study group formation and collaborative learning</li>
+                </ul>
+              
+            </p>
+          </div>
+
+          <div class="featured-service">
+            <h2>4. Project Challenges & Portfolio Builder</h2>
+            <p>
+              Build real projects. Showcase real skills. Put your knowledge to
+              the test with Java-based challenges designed to simulate
+              real-world software tasks. <br><br>From mini games to management systems,
+              every project you complete builds your personal portfolio —
+              showing employers your ability to code and think like a developer.
+              <br><br> 
+              <b>Key Features:</b>
+               <ul>
+                    <li>Beginner to advanced project tiers </li>
+                    <li>Hands-on problem-solving scenarios</li>
+                    <li>GitHub integration for code sharing</li> 
+                    <li>Certificates of completion and skill badges</li>
+                </ul> 
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bars">
+        <div class="bar">
+          <div class="img-container">
+            <h3>Code Forum</h3>
+            <a href="code_forum.html"
+              ><img
+                src="images/theme/fourth-java-edit-export.png"
+                alt="placeholder"
+            /></a>
+            <p>Click the image to go to the code forum!</p>
+          </div>
+
+          <div class="img-container">
+            <h3>Explanation Forum</h3>
+            <a href="explaination_forum.html"
+              ><img
+                src="images/theme/fifth-java-edit-export.png"
+                alt="computer with many lines of code and purple backlighting"
+            /></a>
+            <p>Click the image to go to the explanation forum!</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <p>CodeCraft &copy; 2025.  All rights reserved.</p>
+        <nav aria-label="Legal">
+            <a href="privacy.html">Privacy Policy</a> |
+            <a href="terms.html">Terms of Use & Credits</a> 
+        </nav>
+        <p class="disclaimer"><small>Disclaimer : This website is for educational purposes. Learning outcomes <br> may vary. Verify creator credentials independently.</small></p>
+        <p><small>Last updated: <time datetime="2025-10-24">24 October 2025</time></small></p>
+        <p><small>Contact: <a href="mailto:info@codecraft.com">info@codecraft.com</a></small></p>
+        <p><small>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></small></p>
+        <p><small>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></small></p>
+    </footer>
+  </body>
+    <script>
+        // Enhanced mobile menu functionality
+        const toggleBtn = document.getElementById("menu-toggle");
+        const menu = document.getElementById("menu");
+        const dropbtn = document.querySelector('.dropbtn');
+
+        // Mobile menu toggle
+        toggleBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+            toggleBtn.setAttribute('aria-expanded', !isExpanded);
+            menu.classList.toggle("active");
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener("click", (e) => {
+            if (!menu.contains(e.target) && !toggleBtn.contains(e.target)) {
+                menu.classList.remove("active");
+                toggleBtn.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        // Close menu on link click (mobile)
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                toggleBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Dropdown accessibility
+        if (dropbtn) {
+            dropbtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isExpanded = dropbtn.getAttribute('aria-expanded') === 'true';
+                dropbtn.setAttribute('aria-expanded', !isExpanded);
+            });
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', () => {
+            if (dropbtn) {
+                dropbtn.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</html>

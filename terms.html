@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="CodeCraft, Code Craft, Java, codecraft, code craft, Java Forum"
+    />
+    <title>Terms of Use | CodeCraft&trade;</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/logo/logo-circle-transparent-bg.png"
+      type="image/png"
+    />
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <style>
+      body {
+        font-size: 24px;
+      }
+
+      main {
+        color: white;
+        padding: 30px;
+        letter-spacing: 1px;
+      }
+
+      .site-header {
+        color: white;
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        grid-auto-rows: min-content;
+        gap: 15px;
+      }
+
+      .container h2 {
+        color: black;
+        text-align: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+
+      .container p {
+        padding-top: 10px;
+        padding-bottom: 20px;
+      }
+
+      .accept,
+      .userresp,
+      .ip,
+      .tutor,
+      .liability,
+      .law,
+      .links,
+      .contact {
+        background-color: white;
+        color: black;
+        border-radius: 8px;
+        padding-left: 30px;
+        padding-right: 20px;
+        margin: 10px;
+      }
+
+      .accept {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+      }
+
+      .userresp {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-column-start: 4;
+      }
+
+      .userresp ul li {
+        padding-top: 10px;
+        padding-bottom: 20px;
+        color: black;
+      }
+
+      .ip {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-row-start: 3;
+      }
+
+      .tutor {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-column-start: 4;
+        grid-row-start: 3;
+      }
+
+      .liability {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-row-start: 5;
+      }
+
+      .links {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-column-start: 4;
+        grid-row-start: 5;
+      }
+
+      .law {
+        grid-column: span 4 / span 4;
+        grid-column-start: 2;
+        grid-row-start: 7;
+      }
+
+      .contact {
+        grid-column: span 2 / span 2;
+        grid-column-start: 3;
+        grid-row-start: 8;
+        width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-bottom: 20px;
+      }
+
+      .contact p {
+        text-align: center;
+        letter-spacing: normal;
+        word-wrap: break-word;
+      }
+
+      .contact a {
+        color: black;
+      }
+
+      .contact a:hover {
+        color: darkslategray;
+      }
+
+      .credits h2 {
+        text-align: center;
+        color: white;
+      }
+
+      .caption {
+        font-size: 18px;
+        text-decoration: underline;
+      }
+
+      thead {
+        background-color: white;
+        color: black;
+      }
+
+      table {
+        border: 2px solid white;
+        margin: 0 auto;
+      }
+
+      tr th {
+        border: 2px solid white;
+      }
+
+      td {
+        border: 2px solid white;
+        padding: 10px;
+      }
+
+      tbody tr:hover {
+        color: black;
+        background-color: white;
+      }
+
+      .contact h2 {
+        padding-top: 15px;
+        padding-bottom: 20px;
+      }
+
+      /* Card styling */
+      .accept,
+      .userresp,
+      .ip,
+      .tutor,
+      .liability,
+      .links,
+      .contact,
+      .law {
+        background-color: white;
+        color: black;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .accept:hover,
+      .userresp:hover,
+      .ip:hover,
+      .liability:hover,
+      .links:hover,
+      .contact:hover,
+      .law:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      @media (max-width: 900px) {
+        .grid-container {
+          display: flex;
+          flex-wrap: wrap;
+        }
+
+        .userresp {
+          margin: 0 auto;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .grid-container {
+          display: flex;
+          flex-wrap: wrap;
+        }
+
+        table {
+          flex-wrap: wrap;
+          word-wrap: break-word;
+        }
+
+        caption p {
+          display: inline;
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 400px) {
+        table tr {
+          word-wrap: break-word;
+        }
+
+        caption p {
+          display: inline;
+          text-align: center;
+        }
+      }
+
+      @media (min-width: 650px) {
+        caption p {
+          display: none;
+        }
+      }
+
+      .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Video background -->
+    <div class="videobg">
+      <video class="video" autoplay muted loop playsinline>
+        <source src="images/videos/background.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <header class="header">
+      <div class="dot">
+        <a href="index.html">
+          <img src="images/logo/logo-square.jpg" alt="CodeCraft Logo - Home" />
+        </a>
+      </div>
+          <nav class="master-nav">
+            <button id="menu-toggle" aria-label="Toggle navigation menu">&#9776; Menu</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropbtn" aria-expanded="false">
+                            Services <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="services.html">Services Page</a>
+                            <a href="code_forum.html">Code Forum</a>
+                            <a href="explaination_forum.html">Explanation Forum</a>
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Use & Credits</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="contact_us.html">Contact</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+      <input
+        type="text"
+        class="search"
+        placeholder="Search..."
+        aria-label="Search through site content"
+      />
+    </header>
+    <header class="site-header">
+      <h1 class="T-C">Terms of Use & Credits</h1>
+      <p>
+        <strong>Last updated:</strong>
+        <time datetime="2025-10-24">24 October 2025</time>
+      </p>
+    </header>
+
+    <main id="content" class="container">
+      <!-- Terms of Use Section -->
+      <section class="grid-container">
+        <div class="accept" aria-labelledby="accept">
+          <h2 id="accept">Acceptance of Terms</h2>
+          <hr />
+          <p>
+            By accessing or using this website, you agree to these Terms of Use.
+            If you do not agree, please discontinue use of the site.
+          </p>
+        </div>
+
+        <div class="userresp" aria-labelledby="userresp">
+          <h2 id="userresp">User Responsibilities and Acceptable Use</h2>
+          <hr />
+          <ul>
+            <li>
+              <strong>Lawful use:</strong> do not engage in unlawful or harmful
+              activities.
+            </li>
+            <li>
+              <strong>Integrity:</strong> do not upload misleading content or
+              malware.
+            </li>
+            <li>
+              <strong>Respect:</strong> do not harass, abuse, or infringe rights
+              of others.
+            </li>
+          </ul>
+        </div>
+
+        <div class="ip" aria-labelledby="ip">
+          <h2 id="ip">Intellectual Property</h2>
+          <hr />
+          <p>
+            All content on this site is © 2025 Student Tutor Website Team unless
+            otherwise credited. Personal, non&ndash;commercial use is permitted.
+            Do not reproduce or distribute without permission.
+          </p>
+        </div>
+
+        <div class="tutor" aria-labelledby="tutor">
+          <h2 id="tutor">Tutor and Student Disclaimers</h2>
+          <hr />
+          <p>
+            Tutors listed here are independent. We do not guarantee learning
+            outcomes. Profiles may include user&ndash;provided information that
+            users should verify independently.
+          </p>
+        </div>
+
+        <div class="liability" aria-labelledby="liability">
+          <h2 id="liability">Limitation of Liability</h2>
+          <hr />
+          <p>
+            The site is provided “as is” without warranties. We are not liable
+            for indirect or consequential losses arising from use of the site.
+          </p>
+        </div>
+
+        <div class="links" aria-labelledby="links">
+          <h2 id="links">Links to Third&ndash;Party Sites</h2>
+          <hr />
+          <p>
+            We are not responsible for content or policies of external websites
+            linked from this site.
+          </p>
+        </div>
+
+        <div class="law" aria-labelledby="law">
+          <h2 id="law">Governing Law and Changes</h2>
+          <hr />
+          <p>
+            These terms are governed by the laws of South Africa. We may update
+            these terms periodically. Continued use indicates acceptance of
+            changes.
+          </p>
+        </div>
+
+        <div class="contact" aria-labelledby="contact">
+          <h2 id="contact">Contact Us For More Information</h2>
+          <hr />
+          <p>
+            Email: <a href="mailto:info@codecraft.com">info@codecraft.com</a>
+          </p>
+          <p>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></p>
+          <p>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></p>
+        </div>
+      </section>
+
+      <!-- Credits Section -->
+      <section class="credits" aria-labelledby="credits">
+        <h2 id="credits">Credits and Acknowledgements</h2>
+        <div class="table-wrapper">
+          <table>
+            <caption class="caption" style="margin-bottom: 20px">
+              Resources and Tools Used in This Website
+              <br />
+              <p>Scroll horizontally to see the full table</p>
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Category</th>
+                <th scope="col">Resource</th>
+                <th scope="col">License / Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fonts</td>
+                <td>
+                  Bahnschrift, Segoe UI, Arial (system fonts), Google Fonts
+                  &ndash; Open Sans
+                </td>
+                <td>Open Font License</td>
+              </tr>
+              <tr>
+                <td>Icons</td>
+                <td>Icons8 (https://icons8.com/icons)</td>
+                <td>Free license with attribution</td>
+              </tr>
+              <tr>
+                <td>Images</td>
+                <td>Unsplash, Pinterest, Personal photographs</td>
+                <td>
+                  Unsplash CC0, Pinterest credited to creators, personal
+                  ownership
+                </td>
+              </tr>
+              <tr>
+                <td>Frameworks / Libraries</td>
+                <td>Bootstrap 5</td>
+                <td>MIT License</td>
+              </tr>
+              <tr>
+                <td>Code Snippets</td>
+                <td>W3Schools, MDN Web Docs</td>
+                <td>Educational use</td>
+              </tr>
+              <tr>
+                <td>Development Tools</td>
+                <td>Visual Studio Code (Microsoft), GitHub</td>
+                <td>IDE and version control</td>
+              </tr>
+              <tr>
+                <td>Testing</td>
+                <td>Google Chrome, Microsoft Edge, Mozilla Firefox</td>
+                <td>Browser compatibility checks</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p>CodeCraft &copy; 2025. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="terms.html">Terms of Use & Credits</a>
+      </nav>
+      <p class="disclaimer">
+        <small
+          >Disclaimer : This website is for educational purposes. Learning
+          outcomes <br />
+          may vary. Verify creator credentials independently.</small
+        >
+      </p>
+      <p>
+        <small
+          >Last updated:
+          <time datetime="2025-10-24">24 October 2025</time></small
+        >
+      </p>
+      <p>
+        <small
+          >Contact:
+          <a href="mailto:info@codecraft.com">info@codecraft.com</a></small
+        >
+      </p>
+      <p>
+        <small>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></small>
+      </p>
+      <p>
+        <small>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></small>
+      </p>
+    </footer>
+  </body>
+  <script>
+    // Enhanced mobile menu functionality
+    const toggleBtn = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu");
+    const dropbtn = document.querySelector(".dropbtn");
+
+    // Mobile menu toggle
+    toggleBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isExpanded = toggleBtn.getAttribute("aria-expanded") === "true";
+      toggleBtn.setAttribute("aria-expanded", !isExpanded);
+      menu.classList.toggle("active");
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", (e) => {
+      if (!menu.contains(e.target) && !toggleBtn.contains(e.target)) {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    // Close menu on link click (mobile)
+    menu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Dropdown accessibility
+    if (dropbtn) {
+      dropbtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isExpanded = dropbtn.getAttribute("aria-expanded") === "true";
+        dropbtn.setAttribute("aria-expanded", !isExpanded);
+      });
+    }
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", () => {
+      if (dropbtn) {
+        dropbtn.setAttribute("aria-expanded", "false");
+      }
+    });
+  </script>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="CodeCraft, Code Craft, Java, codecraft, code craft, Java Forum"
+    />
+    <title>Register | CodeCraft&trade;</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/logo/logo-circle-transparent-bg.png"
+      type="image/png"
+    />
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      .form-container {
+        margin: 30px auto;
+      }
+
+      /* Additional form-specific styles */
+      .form-container h2 {
+        color: black;
+        margin-bottom: 10px;
+      }
+
+      .form-container hr {
+        border: none;
+        height: 2px;
+        background: linear-gradient(to right, transparent, black, transparent);
+        margin: 15px 0;
+      }
+
+      .form-container a {
+        color: black;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .form-container a:hover {
+        text-decoration: underline;
+        color: darkslategray;
+      }
+
+      @media (min-width: 768px) {
+        .form-container {
+          margin: 50px auto;
+        }
+      }
+    </style>
+    <div class="videobg">
+      <video class="video" autoplay muted loop playsinline>
+        <source src="images/videos/background.mp4" />
+      </video>
+    </div>
+  </head>
+  <body>
+    <header class="header">
+      <div class="dot">
+        <a href="index.html"
+          ><img src="images/logo/logo-square.jpg" alt="Codecraft Logo"
+        /></a>
+      </div>
+      <nav class="master-nav">
+            <button id="menu-toggle" aria-label="Toggle navigation menu">&#9776; Menu</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropbtn" aria-expanded="false">
+                            Services <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="services.html">Services Page</a>
+                            <a href="code_forum.html">Code Forum</a>
+                            <a href="explaination_forum.html">Explanation Forum</a>
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Use & Credits</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="contact_us.html">Contact</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+      <input type="text" class="search" placeholder="Search..." />
+    </header>
+    <main>
+      <form>
+        <div class="form-container">
+          <div class="scan-line"></div>
+          <h2>Registration Form</h2>
+          <hr />
+
+          <div class="form-group">
+            <label for="fname">First Name:</label>
+            <input
+              type="text"
+              id="fname"
+              name="fname"
+              placeholder="e.g. John"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="lname">Last Name:</label>
+            <input
+              type="text"
+              id="lname"
+              name="lname"
+              placeholder="e.g. Doe"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g. johndoe@gmail.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password:</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+              minlength="8"
+            />
+            <small style="display: block; margin-top: 5px; color: #666"
+              >Password must be at least 8 characters long</small
+            >
+          </div>
+
+          <div class="form-group">
+            <a href="login.html">Already have an account? Login here</a>
+          </div>
+
+          <input type="submit" value="Register" />
+        </div>
+      </form>
+    </main>
+    <footer class="log-reg-footer" role="contentinfo">
+      <p>CodeCraft &copy; 2025. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="terms.html">Terms of Use & Credits</a>
+      </nav>
+      <p class="disclaimer">
+        <small
+          >Disclaimer : This website is for educational purposes. Learning
+          outcomes <br />
+          may vary. Verify creator credentials independently.</small
+        >
+      </p>
+      <p>
+        <small
+          >Last updated:
+          <time datetime="2025-10-24">24 October 2025</time></small
+        >
+      </p>
+      <p>
+        <small
+          >Contact:
+          <a href="mailto:info@codecraft.com">info@codecraft.com</a></small
+        >
+      </p>
+      <p>
+        <small>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></small>
+      </p>
+      <p>
+        <small>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></small>
+      </p>
+    </footer>
+  </body>
+  <script>
+    // Enhanced mobile menu functionality
+    const toggleBtn = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu");
+    const dropbtn = document.querySelector(".dropbtn");
+
+    // Mobile menu toggle
+    toggleBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isExpanded = toggleBtn.getAttribute("aria-expanded") === "true";
+      toggleBtn.setAttribute("aria-expanded", !isExpanded);
+      menu.classList.toggle("active");
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", (e) => {
+      if (!menu.contains(e.target) && !toggleBtn.contains(e.target)) {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    // Close menu on link click (mobile)
+    menu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Dropdown accessibility
+    if (dropbtn) {
+      dropbtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isExpanded = dropbtn.getAttribute("aria-expanded") === "true";
+        dropbtn.setAttribute("aria-expanded", !isExpanded);
+      });
+    }
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", () => {
+      if (dropbtn) {
+        dropbtn.setAttribute("aria-expanded", "false");
+      }
+    });
+  </script>
+</html>

@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="CodeCraft, Code Craft, Java, codecraft, code craft, Java Forum"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/logo/logo-circle-transparent-bg.png"
+      type="image/png"
+    />
+    <title>Code Forum | CodeCraft&trade;</title>
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      .Hero {
+        text-align: center;
+        margin: 20px 0;
+        color: white;
+      }
+
+
+      @media (min-width:1024px) {
+          .grid_container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin: 0 auto;
+            gap: 20px;
+      }
+    }
+
+      @media (max-width:320px){
+        .Hero {
+          font-size: 14px;
+        }
+        
+        .grid_container {
+          display: block;
+          margin: 0 auto;
+          max-width: 90%;
+        }
+
+        .grid-1,
+        .grid-2,
+        .grid-3,
+        .grid-4,
+        .grid-5,
+        .grid-6,
+        .grid-7,
+        .grid-8,
+        .grid-9 {
+          margin-bottom: 20px;
+        }
+    }
+    
+      .grid-1,
+      .grid-2,
+      .grid-3,
+      .grid-4,
+      .grid-5,
+      .grid-6,
+      .grid-7,
+      .grid-8,
+      .grid-9 {
+        background: transparent;
+        border: solid 3px white;
+        border-radius: 10px;
+        height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        position: relative;
+        color: white;
+        text-align: center;
+      }
+
+      .grid-content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+      }
+
+      .grid-title {
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 5px;
+      }
+
+      .grid-author {
+        font-size: 12px;
+        font-style: italic;
+        margin-top: 5px;
+      }
+
+      .button {
+        padding: 8px 16px;
+        background: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 2px;
+      }
+
+      .add-content-btn {
+        padding: 8px 16px;
+        background: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 2px;
+      }
+
+      .edit-content-btn {
+        padding: 6px 12px;
+        background: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 2px;
+        font-size: 12px;
+      }
+
+      /* Modal Styles */
+      .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .modal-content {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 80%;
+        max-width: 600px;
+        max-height: 80vh;
+        overflow-y: auto;
+      }
+
+      .modal h2 {
+        margin-top: 0;
+        color: #333;
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .form-group textarea,
+      .form-group input {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      .form-group textarea {
+        height: 100px;
+        resize: vertical;
+      }
+
+      .modal-buttons {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        margin-top: 20px;
+      }
+
+      .submit-btn {
+        background: #4caf50;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .cancel-btn {
+        background: #f44336;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+    <div class="videobg">
+      <video class="video" autoplay muted loop playsinline>
+        <source src="images/videos/background.mp4" />
+      </video>
+    </div>
+  </head>
+  <body>
+    <header class="header">
+      <div class="dot">
+        <a href="index.html"
+          ><img src="images/logo/logo-square.jpg" alt="Codecraft Logo"
+        /></a>
+      </div>
+      <nav class="master-nav">
+            <button id="menu-toggle" aria-label="Toggle navigation menu">&#9776; Menu</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropbtn" aria-expanded="false">
+                            Services <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="services.html">Services Page</a>
+                            <a href="code_forum.html">Code Forum</a>
+                            <a href="explaination_forum.html">Explanation Forum</a>
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Use & Credits</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="contact_us.html">Contact</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+      <input type="text" class="search" placeholder="Search..." />
+    </header>
+    <header class="Hero">
+      <h1>JAVA CODES</h1>
+      <p>Post and Copy code linked to explanations</p>
+      <hr />
+    </header>
+
+    <div class="grid_container">
+      <div class="grid-1" id="01">
+        <div class="grid-content">
+          <div class="grid-title">Code #01</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('01')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('01')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#1"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-2" id="02">
+        <div class="grid-content">
+          <div class="grid-title">Code #02</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('02')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('02')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#2"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-3" id="03">
+        <div class="grid-content">
+          <div class="grid-title">Code #03</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('03')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('03')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#3"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <!-- Repeat for grids 04-09 with the same structure -->
+      <div class="grid-4" id="04">
+        <div class="grid-content">
+          <div class="grid-title">Code #04</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('04')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('04')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#4"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-5" id="05">
+        <div class="grid-content">
+          <div class="grid-title">Code #05</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('05')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('05')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum_.html#5"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-6" id="06">
+        <div class="grid-content">
+          <div class="grid-title">Code #06</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('06')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('06')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#6"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-7" id="07">
+        <div class="grid-content">
+          <div class="grid-title">Code #07</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('07')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('07')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#7"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-8" id="08">
+        <div class="grid-content">
+          <div class="grid-title">Code #08</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('08')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('08')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#8"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+
+      <div class="grid-9" id="09">
+        <div class="grid-content">
+          <div class="grid-title">Code #09</div>
+          <div class="grid-text">Click "Add Code" to add content</div>
+          <div class="grid-author"></div>
+        </div>
+        <div>
+          <button class="add-content-btn" onclick="openModal('09')">
+            Add Code
+          </button>
+          <button
+            class="edit-content-btn"
+            onclick="openModal('09')"
+            style="display: none"
+          >
+            Edit
+          </button>
+          <a href="Explaination_forum.html#9"
+            ><button class="button">See Explanation</button></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for adding content -->
+    <div id="contentModal" class="modal">
+      <div class="modal-content">
+        <h2 id="modalTitle">Add Java Code</h2>
+        <form id="contentForm">
+          <input type="hidden" id="modalGridId" />
+          <div class="form-group">
+            <label for="codeTitle">Code Title:</label>
+            <input
+              type="text"
+              id="codeTitle"
+              placeholder="Enter code title"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="javaCode">Java Code:</label>
+            <textarea
+              id="javaCode"
+              placeholder="Paste your Java code here..."
+              required
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="codeDescription">Description:</label>
+            <textarea
+              id="codeDescription"
+              placeholder="Brief description of what this code does..."
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="authorName">Your Name:</label>
+            <input
+              type="text"
+              id="authorName"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+          <div class="modal-buttons">
+            <button type="button" class="cancel-btn" onclick="closeModal()">
+              Cancel
+            </button>
+            <button type="submit" class="submit-btn">Submit Code</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer" role="contentinfo">
+      <p>CodeCraft &copy; 2025. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="terms.html">Terms of Use & Credits</a>
+      </nav>
+      <p class="disclaimer">
+        <small
+          >Disclaimer : This website is for educational purposes. Learning
+          outcomes <br />
+          may vary. Verify creator credentials independently.</small
+        >
+      </p>
+      <p>
+        <small
+          >Last updated:
+          <time datetime="2025-10-24">24 October 2025</time></small
+        >
+      </p>
+      <p>
+        <small
+          >Contact:
+          <a href="mailto:info@codecraft.com">info@codecraft.com</a></small
+        >
+      </p>
+      <p>
+        <small>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></small>
+      </p>
+      <p>
+        <small>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></small>
+      </p>
+    </footer>
+
+    <script>
+      let currentGridId = "";
+
+      function openModal(gridId) {
+        currentGridId = gridId;
+        document.getElementById("modalGridId").value = gridId;
+        document.getElementById("contentModal").style.display = "flex";
+        document.getElementById(
+          "modalTitle"
+        ).textContent = `Add Code for Grid ${gridId}`;
+
+        // Clear form
+        document.getElementById("contentForm").reset();
+      }
+
+      function closeModal() {
+        document.getElementById("contentModal").style.display = "none";
+        currentGridId = "";
+      }
+
+      function updateGridContent(gridId, title, code, description, author) {
+        const grid = document.getElementById(gridId);
+        const contentDiv = grid.querySelector(".grid-content");
+        const addBtn = grid.querySelector(".add-content-btn");
+        const editBtn = grid.querySelector(".edit-content-btn");
+
+        // Update grid content
+        contentDiv.querySelector(".grid-title").textContent = title;
+        const displayText = description || code;
+        contentDiv.querySelector(".grid-text").textContent =
+          displayText.length > 100
+            ? displayText.substring(0, 100) + "..."
+            : displayText;
+        contentDiv.querySelector(".grid-author").textContent = `By: ${author}`;
+
+        // Show edit button and hide add button
+        addBtn.style.display = "none";
+        editBtn.style.display = "inline-block";
+
+        // Change grid background to indicate content exists
+        grid.style.background = "darkblue";
+      }
+
+      document
+        .getElementById("contentForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const title = document.getElementById("codeTitle").value;
+          const code = document.getElementById("javaCode").value;
+          const description = document.getElementById("codeDescription").value;
+          const author = document.getElementById("authorName").value;
+
+          // Update the grid content directly
+          updateGridContent(currentGridId, title, code, description, author);
+
+          alert(`Code submitted to Grid ${currentGridId}!`);
+          closeModal();
+        });
+
+      // Close modal when clicking outside
+      document
+        .getElementById("contentModal")
+        .addEventListener("click", function (e) {
+          if (e.target === this) {
+            closeModal();
+          }
+        });
+
+      // Enhanced mobile menu functionality
+      const toggleBtn = document.getElementById("menu-toggle");
+      const menu = document.getElementById("menu");
+      const dropbtn = document.querySelector(".dropbtn");
+
+      // Mobile menu toggle
+      toggleBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isExpanded = toggleBtn.getAttribute("aria-expanded") === "true";
+        toggleBtn.setAttribute("aria-expanded", !isExpanded);
+        menu.classList.toggle("active");
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener("click", (e) => {
+        if (!menu.contains(e.target) && !toggleBtn.contains(e.target)) {
+          menu.classList.remove("active");
+          toggleBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      // Close menu on link click (mobile)
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menu.classList.remove("active");
+          toggleBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Dropdown accessibility
+      if (dropbtn) {
+        dropbtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const isExpanded = dropbtn.getAttribute("aria-expanded") === "true";
+          dropbtn.setAttribute("aria-expanded", !isExpanded);
+        });
+      }
+
+      // Close dropdown when clicking outside
+      document.addEventListener("click", () => {
+        if (dropbtn) {
+          dropbtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

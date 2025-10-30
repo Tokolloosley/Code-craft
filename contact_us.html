@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="CodeCraft, Code Craft, Java, codecraft, code craft, Java Forum"
+    />
+    <title>Contact Us | CodeCraft&trade;</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/logo/logo-circle-transparent-bg.png"
+      type="image/png"
+    />
+
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      .contact-form,
+      .contact-info {
+        margin: 30px auto;
+        padding: 25px 20px;
+        max-width: 100%;
+        background: white;
+      }
+
+      .contact-info {
+        text-align: center;
+      }
+
+      .contact-form h2,
+      .contact-info h2 {
+        color: black;
+        margin-bottom: 15px;
+        text-align: center;
+      }
+
+      .contact-form h3,
+      .contact-info h3,
+      .contact-info h4 {
+        color: black;
+        margin: 20px 0 10px 0;
+      }
+
+      .contact-form hr,
+      .contact-info hr {
+        border: none;
+        height: 2px;
+        background: linear-gradient(to right, transparent, black, transparent);
+        margin: 15px 0;
+      }
+
+      .contact-info p {
+        color: black;
+        line-height: 1.6;
+        margin-bottom: 15px;
+      }
+
+      .social-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+
+      .social-buttons a {
+        display: inline-block;
+        transition: transform 0.3s ease;
+      }
+
+      .social-buttons a:hover {
+        transform: scale(1.1);
+      }
+
+      /* Tablet styles */
+      @media (min-width: 768px) {
+        .contact-form,
+        .contact-info {
+          margin: 50px auto;
+          padding: 30px;
+          max-width: 500px;
+        }
+      }
+    </style>
+    <div class="videobg">
+      <video class="video" autoplay muted loop playsinline>
+        <source src="images/videos/background.mp4" />
+      </video>
+    </div>
+  </head>
+  <body>
+    <header class="header">
+      <div class="dot">
+        <a href="index.html"
+          ><img src="images/logo/logo-square.jpg" alt="Codecraft Logo"
+        /></a>
+      </div>
+      <nav class="master-nav">
+            <button id="menu-toggle" aria-label="Toggle navigation menu">&#9776; Menu</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropbtn" aria-expanded="false">
+                            Services <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="services.html">Services Page</a>
+                            <a href="code_forum.html">Code Forum</a>
+                            <a href="explaination_forum.html">Explanation Forum</a>
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms of Use & Credits</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="contact_us.html">Contact</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+      <input type="text" class="search" placeholder="Search..." />
+    </header>
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="scan-line"></div>
+        <h2 style="margin-top: 0">Contact Information</h2>
+        <hr />
+        <h3>Phone</h3>
+        <p>
+          If you prefer to reach us by phone, you can call us at
+          <strong>(123) 433-7450</strong>. Our support team is available Monday
+          to Friday, 9 AM to 6 PM EST.
+        </p>
+        <h3>Email</h3>
+        <p>
+          For general inquiries: <strong>info@codecraft.com</strong><br />
+          For technical support: <strong>support@codecraft.com</strong>
+        </p>
+        <h4>Follow us on Social Media!</h4>
+        <p>Stay updated with our latest news and updates:</p>
+        <div class="social-buttons">
+          <a
+            href="https://www.facebook.com"
+            target="_blank"
+            aria-label="Visit our Facebook page"
+          >
+            <img
+              width="48"
+              height="48"
+              src="https://img.icons8.com/color/48/facebook-new.png"
+              alt="Facebook icon"
+            />
+          </a>
+          <a
+            href="https://www.instagram.com"
+            target="_blank"
+            aria-label="Visit our Instagram page"
+          >
+            <img
+              width="48"
+              height="48"
+              src="https://img.icons8.com/fluency/48/instagram-new.png"
+              alt="Instagram icon"
+            />
+          </a>
+          <a
+            href="https://www.tiktok.com"
+            target="_blank"
+            aria-label="Visit our TikTok page"
+          >
+            <img
+              width="48"
+              height="48"
+              src="https://img.icons8.com/fluency/48/tiktok.png"
+              alt="TikTok icon"
+            />
+          </a>
+          <a
+            href="https://x.com"
+            target="_blank"
+            aria-label="Visit our X (Twitter) page"
+          >
+            <img
+              width="50"
+              height="50"
+              src="https://img.icons8.com/ios-filled/50/twitterx--v1.png"
+              alt="X (Twitter) icon"
+            />
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="scan-line"></div>
+        <form action="#">
+          <h2>Send us a message</h2>
+          <hr />
+          <h3>We'd love to hear from you!</h3>
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="Type your full name"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="Type your email address"
+            />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject:</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              placeholder="What is this regarding?"
+            />
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              placeholder="Type your message here... How can we help you?"
+              rows="5"
+            ></textarea>
+          </div>
+          <input type="submit" value="Send Message" />
+        </form>
+      </div>
+    </div>
+    <footer class="footer" role="contentinfo">
+      <p>CodeCraft &copy; 2025. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="terms.html">Terms of Use & Credits</a>
+      </nav>
+      <p class="disclaimer">
+        <small
+          >Disclaimer : This website is for educational purposes. Learning
+          outcomes <br />
+          may vary. Verify creator credentials independently.</small
+        >
+      </p>
+      <p>
+        <small
+          >Last updated:
+          <time datetime="2025-10-24">24 October 2025</time></small
+        >
+      </p>
+      <p>
+        <small
+          >Contact:
+          <a href="mailto:info@codecraft.com">info@codecraft.com</a></small
+        >
+      </p>
+      <p>
+        <small>Phone: <a href="tel:+2723 433 7450">+27 23 433 7450</a></small>
+      </p>
+      <p>
+        <small>Fax: <a href="tel:+2723 433 7540">+27 23 433 7540</a></small>
+      </p>
+    </footer>
+  </body>
+  <script>
+    // Enhanced mobile menu functionality
+    const toggleBtn = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu");
+    const dropbtn = document.querySelector(".dropbtn");
+
+    // Mobile menu toggle
+    toggleBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isExpanded = toggleBtn.getAttribute("aria-expanded") === "true";
+      toggleBtn.setAttribute("aria-expanded", !isExpanded);
+      menu.classList.toggle("active");
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", (e) => {
+      if (!menu.contains(e.target) && !toggleBtn.contains(e.target)) {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    // Close menu on link click (mobile)
+    menu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("active");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Dropdown accessibility
+    if (dropbtn) {
+      dropbtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isExpanded = dropbtn.getAttribute("aria-expanded") === "true";
+        dropbtn.setAttribute("aria-expanded", !isExpanded);
+      });
+    }
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", () => {
+      if (dropbtn) {
+        dropbtn.setAttribute("aria-expanded", "false");
+      }
+    });
+  </script>
+</html>
